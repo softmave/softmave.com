@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoftMave Oy</title>
+<meta name="description" content="SoftMave Oy is a Finnish video game company. We develop and publish games.">
+<link rel="canonical" href="https://softmave.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23123c37'/%3E%3Cpath d='M22 8H10v8h12v8H10' fill='none' stroke='%23f4f1e8' stroke-width='4'/%3E%3C/svg%3E">
+<meta property="og:title" content="SoftMave Oy">
+<meta property="og:description" content="A Finnish video game company. We develop and publish games.">
+<meta property="og:url" content="https://softmave.com/">
+<meta property="og:type" content="website">
+<style>
+  :root { color-scheme: light dark; --bg: #f4f1e8; --ink: #17211f; --soft: #52605c; --line: #c9cabd; --accent: #0f5c50; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101816; --ink: #ecebe2; --soft: #a3b0ab; --line: #2f3d39; --accent: #7fd1bf; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .page { max-width: 46rem; margin: 0 auto; padding: clamp(2.5rem, 9vw, 6rem) 1.5rem 3rem; }
+  h1 { margin: 0 0 1.25rem; font-size: clamp(2.5rem, 9vw, 4.25rem); line-height: 1.05; letter-spacing: -.03em; }
+  .lead { margin: 0; max-width: 34rem; font-size: clamp(1.2rem, 3.4vw, 1.45rem); line-height: 1.45; text-wrap: pretty; }
+  h2 { margin: 0 0 .75rem; font-size: 1.0625rem; }
+  section { margin-top: clamp(2.5rem, 7vw, 4rem); }
+  dl { margin: 0; border-top: 1px solid var(--line); }
+  dl div { display: grid; grid-template-columns: 13rem 1fr; gap: 0 1.5rem; padding: .8rem 0; border-bottom: 1px solid var(--line); }
+  dt { color: var(--soft); white-space: nowrap; }
+  dd { margin: 0; overflow-wrap: anywhere; }
+  address { font-style: normal; }
+  a { color: var(--accent); text-underline-offset: .2em; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .fi p { margin: 0; max-width: 34rem; }
+  @media (max-width: 34rem) { dl div { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>SoftMave Oy</h1>
+  <p class="lead">SoftMave Oy is a Finnish video game company. We develop and publish games.</p>
+
+  <section aria-labelledby="company">
+    <h2 id="company">Company details</h2>
+    <dl>
+      <div><dt>Legal name</dt><dd>SoftMave Oy</dd></div>
+      <div><dt>Business ID (Y-tunnus)</dt><dd>3666961-1</dd></div>
+      <div><dt>Address</dt><dd><address>Haarlankatu 4 B 2<br>33230 Tampere<br>Finland</address></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:info@softmave.com">info@softmave.com</a></dd></div>
+    </dl>
+  </section>
+
+  <section class="fi" lang="fi" aria-labelledby="suomeksi">
+    <h2 id="suomeksi">Suomeksi</h2>
+    <p>SoftMave Oy on suomalainen osakeyhtiö. Kehitämme ja julkaisemme videopelejä. Yhteystiedot ja Y-tunnus ovat yllä.</p>
+  </section>
+</main>
+</body>
+</html>
